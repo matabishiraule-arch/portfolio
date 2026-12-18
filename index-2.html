@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raul - Assistance informatique et mobile a Bukavu</title>
+<meta name="description" content="PC lent, bug ou telephone bloque ? Assistance informatique et mobile a Bukavu : diagnostic rapide, reinstallation/reinitialisation systeme, configuration et conseils pratiques. Contact WhatsApp : +243 989 427 516.">
+<meta name="author" content="Matabishi Raul Cigogo">
+<meta name="theme-color" content="#101820">
+
+<!-- A MODIFIER apres publication : remplacez par l'URL reelle du site -->
+<link rel="canonical" href="https://VOTRE-SITE.example/">
+
+<!-- Open Graph (apercu WhatsApp, Facebook, etc.) -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Raul - Assistance informatique et mobile a Bukavu">
+<meta property="og:description" content="PC lent, bug ou telephone bloque ? Diagnostic rapide, reinstallation/reinitialisation, configuration et conseils pratiques.">
+<meta property="og:url" content="https://VOTRE-SITE.example/">
+<!-- Optionnel : ajoutez une image 1200x630 (logo ou photo) dans le meme dossier, puis activez la ligne suivante.
+<meta property="og:image" content="https://VOTRE-SITE.example/apercu.jpg">
+-->
+<meta name="twitter:card" content="summary">
+
+<!-- Icone simple en SVG integre (aucun fichier externe) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101820'/%3E%3Cpath d='M18 46V18h15a10 10 0 0 1 0 20H18m17 0 11 8' fill='none' stroke='%23F2B84B' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Raul - Assistance informatique et mobile",
+  "founder": "Matabishi Raul Cigogo",
+  "telephone": "+243989427516",
+  "email": "matabishiraule@gmail.com",
+  "areaServed": "Bukavu, RDC",
+  "address": { "@type": "PostalAddress", "addressLocality": "Bukavu", "addressCountry": "CD" },
+  "description": "Diagnostic, reinstallation et reinitialisation systeme, configuration et conseils pour PC et smartphones."
+}
+</script>
+
+<style>
+:root{
+  --bg:#101820;
+  --surface:#17222d;
+  --surface-2:#1e2c39;
+  --line:#2c3d4d;
+  --text:#e9eef3;
+  --muted:#a3b3c2;
+  --accent:#f2b84b;
+  --accent-ink:#1a1305;
+  --wa:#25d366;
+  --wa-ink:#06210f;
+  --radius:10px;
+  --maxw:1080px;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--sans);
+  font-size:1.0625rem;
+  line-height:1.6;
+  padding-bottom:5rem;
+}
+img,svg{max-width:100%;display:block}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem}
+
+.skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--accent-ink);padding:.6rem 1rem;z-index:100}
+.skip:focus{left:0}
+
+/* En-tete */
+.site-header{border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.9rem;padding-bottom:.9rem}
+.brand{font-family:var(--serif);font-size:1.2rem;font-weight:700;color:var(--text);text-decoration:none}
+.brand small{display:block;font-family:var(--sans);font-weight:400;font-size:.8rem;color:var(--muted);line-height:1.2}
+.nav{display:none;gap:1.5rem}
+.nav a{color:var(--muted);text-decoration:none;font-size:.95rem}
+.nav a:hover{color:var(--text)}
+@media (min-width:720px){.nav{display:flex}}
+
+/* Boutons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55rem;
+  min-height:48px;padding:.75rem 1.3rem;
+  border-radius:var(--radius);border:2px solid transparent;
+  font:inherit;font-weight:700;text-decoration:none;cursor:pointer;
+}
+.btn-wa{background:var(--wa);color:var(--wa-ink)}
+.btn-wa:hover{background:#3be07b}
+.btn-ghost{background:transparent;color:var(--text);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.btn-accent{background:var(--accent);color:var(--accent-ink)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* Hero */
+.hero{padding:2.5rem 0 3rem}
+.hero .wrap{display:grid;gap:2.25rem}
+.zone{display:inline-flex;align-items:center;gap:.5rem;color:var(--muted);font-size:.95rem;margin:0 0 1rem}
+.zone svg{width:18px;height:18px;color:var(--accent);flex:none}
+h1{
+  font-family:var(--serif);
+  font-size:clamp(2.1rem,8vw,3.6rem);
+  line-height:1.08;margin:0 0 1rem;letter-spacing:-.01em;
+}
+.lead{color:var(--muted);font-size:1.1rem;max-width:34rem;margin:0 0 1.75rem}
+.actions{display:flex;flex-wrap:wrap;gap:.75rem}
+
+.report{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;max-width:30rem;
+}
+.report h2{font-size:1rem;margin:0 0 .25rem}
+.report .note{color:var(--muted);font-size:.85rem;margin:0 0 1rem}
+.report dl{margin:0}
+.report .row{padding:.8rem 0;border-top:1px solid var(--line)}
+.report dt{font-weight:700;color:var(--accent);font-size:.9rem}
+.report dd{margin:.15rem 0 0;font-size:.95rem}
+@media (min-width:860px){
+  .hero{padding:4rem 0 4.5rem}
+  .hero .wrap{grid-template-columns:1.2fr .8fr;align-items:center;gap:3rem}
+}
+
+/* Sections */
+section{padding:3rem 0}
+.alt{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2.title{font-family:var(--serif);font-size:clamp(1.6rem,5vw,2.2rem);line-height:1.15;margin:0 0 .6rem}
+.intro{color:var(--muted);max-width:38rem;margin:0 0 1.75rem}
+
+.grid{display:grid;gap:1rem}
+@media (min-width:640px){.grid.two{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:900px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+
+.card{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem}
+.alt .card{background:var(--bg)}
+.card h3{margin:.75rem 0 .4rem;font-size:1.15rem;line-height:1.3}
+.card p{margin:0;color:var(--muted)}
+.card p + p{margin-top:.6rem}
+.card .icon{width:36px;height:36px;color:var(--accent)}
+.card .warn{color:var(--text);border-left:3px solid var(--accent);padding-left:.75rem}
+
+/* Processus */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:1rem;counter-reset:step}
+.steps li{counter-increment:step;display:grid;grid-template-columns:2.6rem 1fr;gap:1rem;align-items:start}
+.steps li::before{
+  content:counter(step);
+  width:2.6rem;height:2.6rem;border-radius:50%;
+  display:grid;place-items:center;
+  background:var(--accent);color:var(--accent-ink);font-weight:800;font-size:1.1rem;
+}
+.steps h3{margin:.1rem 0 .25rem;font-size:1.15rem}
+.steps p{margin:0;color:var(--muted)}
+@media (min-width:860px){
+  .steps{grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .steps li{grid-template-columns:1fr;gap:.75rem}
+}
+
+/* Cas types */
+.case dl{margin:.75rem 0 0}
+.case dt{font-size:.85rem;font-weight:700;color:var(--accent);margin-top:.7rem}
+.case dd{margin:.1rem 0 0;color:var(--muted)}
+.case h3{margin-top:0}
+
+/* Contact */
+.contact{display:grid;gap:1rem}
+@media (min-width:860px){.contact{grid-template-columns:1fr 1fr}}
+.info{list-style:none;margin:0;padding:0}
+.info li{padding:.85rem 0;border-top:1px solid var(--line)}
+.info li:first-child{border-top:0;padding-top:0}
+.info strong{display:block;font-size:.9rem;color:var(--accent)}
+.info a{color:var(--text)}
+.hours{margin:0;padding:0;list-style:none}
+.hours li{display:flex;justify-content:space-between;gap:1rem;padding:.2rem 0}
+.hours span:last-child{color:var(--muted);text-align:right}
+.phone-line{display:flex;flex-wrap:wrap;align-items:center;gap:.75rem;margin-top:.25rem}
+.phone-line .num{font-size:1.2rem;font-weight:700}
+.copy-btn{min-height:40px;padding:.4rem .9rem;font-size:.95rem}
+.status{min-height:1.4em;color:var(--wa);font-size:.9rem;margin:.4rem 0 0}
+.social{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1rem}
+
+/* Transparence */
+.trust{display:grid;gap:.9rem;margin:0;padding:0;list-style:none;max-width:44rem}
+.trust li{padding-left:1.4rem;position:relative;color:var(--muted)}
+.trust li::before{content:"";position:absolute;left:0;top:.7em;width:.55rem;height:.55rem;border-radius:50%;background:var(--accent)}
+.trust strong{color:var(--text)}
+
+footer{border-top:1px solid var(--line);padding:1.5rem 0;color:var(--muted);font-size:.9rem}
+
+/* Barre WhatsApp fixe (mobile) */
+.sticky{
+  position:fixed;left:0;right:0;bottom:0;z-index:50;
+  background:rgba(16,24,32,.96);border-top:1px solid var(--line);
+  padding:.6rem 1rem calc(.6rem + env(safe-area-inset-bottom));
+}
+.sticky .btn{width:100%}
+@media (min-width:860px){.sticky{display:none}body{padding-bottom:0}}
+</style>
+</head>
+
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">Raul<small>Assistance informatique et mobile</small></a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#processus">Processus</a>
+      <a href="#realisations">Cas types</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <p class="zone">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          Bukavu, Karhale / Bukavu brasserie
+        </p>
+        <h1>PC lent, bug ou téléphone bloqué ?</h1>
+        <p class="lead">Assistance informatique et mobile : diagnostic rapide, réinstallation/réinitialisation système, configuration et conseils pratiques. Vous savez ce qui sera fait et combien cela coûte avant que je commence.</p>
+        <div class="actions">
+          <a class="btn btn-wa" href="https://wa.me/243989427516?text=Bonjour%20Raul%2C%20j%27ai%20besoin%20d%27aide%20avec%20mon%20appareil.%0A%0AMod%C3%A8le%20%3A%20%0APanne%20%3A%20%0A%0AMerci%20!" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.200zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.300-2.900c-.2-.4.200-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200 5.200 5.200 0 0 0 1.100 2.800 11.900 11.900 0 0 0 4.600 4c1.700.7 2.400.8 3.200.7a2.700 2.700 0 0 0 1.800-1.300 2.200 2.200 0 0 0 .2-1.300c-.1-.1-.2-.2-.5-.3z"/></svg>
+            Écrire sur WhatsApp
+          </a>
+          <a class="btn btn-ghost" href="#services">Voir les services</a>
+        </div>
+      </div>
+
+      <aside class="report" aria-label="Exemple de fiche de diagnostic">
+        <h2>Exemple de fiche de diagnostic</h2>
+        <p class="note">Voici comment je vous explique un problème, en mots simples.</p>
+        <dl>
+          <div class="row"><dt>Ce que vous constatez</dt><dd>Le PC met plus de 5 minutes à démarrer et se bloque souvent.</dd></div>
+          <div class="row"><dt>Cause probable</dt><dd>Disque presque plein et trop de programmes lancés au démarrage.</dd></div>
+          <div class="row"><dt>Ce que je propose</dt><dd>Sauvegarde, nettoyage, optimisation, puis conseils pour garder le PC rapide.</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services" class="alt" aria-labelledby="t-services">
+    <div class="wrap">
+      <h2 class="title" id="t-services">Services</h2>
+      <p class="intro">Pour les ordinateurs (Windows et Linux) et les smartphones. Chaque intervention commence par un diagnostic et un devis.</p>
+      <div class="grid two">
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg>
+          <h3>Diagnostic PC et smartphone</h3>
+          <p>Je cherche la vraie cause : lenteur, écran bleu, redémarrages, batterie, virus, stockage plein, application qui plante. Vous repartez avec une explication claire et un devis.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+          <h3>Installation et réinstallation système</h3>
+          <p>Windows ou Linux : installation propre, pilotes, mises à jour et logiciels utiles, pour repartir sur un système rapide et stable.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.500h2"/></svg>
+          <h3>Réinitialisation et déblocage logiciel</h3>
+          <p>Téléphone bloqué, figé ou qui ne démarre plus correctement : réinitialisation et déblocage logiciel.</p>
+          <p>Je travaille uniquement sur des appareils dont vous êtes le propriétaire.</p>
+        </article>
+        <article class="card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>
+          <h3>Configuration, optimisation et conseils pratiques</h3>
+          <p>Réglages du PC ou du téléphone, comptes, messagerie, antivirus, bonnes habitudes pour éviter les pannes.</p>
+          <p class="warn">Une sauvegarde de vos fichiers est faite avant toute opération qui peut effacer des données, si votre appareil le permet.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSUS -->
+  <section id="processus" aria-labelledby="t-processus">
+    <div class="wrap">
+      <h2 class="title" id="t-processus">Comment ça se passe</h2>
+      <p class="intro">Trois étapes simples, sans surprise sur le prix.</p>
+      <ol class="steps">
+        <li>
+          <div>
+            <h3>Décrivez le modèle et la panne sur WhatsApp</h3>
+            <p>Envoyez la marque, le modèle et ce qui ne va pas. Une photo ou une capture d'écran de l'erreur aide beaucoup.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Diagnostic et devis avant intervention</h3>
+            <p>Je regarde l'appareil, je vous explique le problème et je vous donne le prix. Rien n'est fait sans votre accord.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Intervention et vérification</h3>
+            <p>Je répare, puis nous testons ensemble que tout fonctionne avant que vous récupériez votre appareil.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- REALISATIONS -->
+  <!-- Cas types anonymises : remplacez-les par vos vrais cas (sans nom ni donnees personnelles). -->
+  <section id="realisations" class="alt" aria-labelledby="t-real">
+    <div class="wrap">
+      <h2 class="title" id="t-real">Cas types</h2>
+      <p class="intro">Exemples de situations courantes, présentés sans aucune information personnelle.</p>
+      <div class="grid three">
+        <article class="card case">
+          <h3>PC portable très lent</h3>
+          <dl>
+            <dt>Problème</dt><dd>Démarrage interminable, programmes qui ne répondent plus.</dd>
+            <dt>Intervention</dt><dd>Diagnostic du disque, sauvegarde, nettoyage et réinstallation de Windows.</dd>
+            <dt>Résultat</dt><dd>Un PC qui démarre vite, avec des conseils pour le garder propre.</dd>
+          </dl>
+        </article>
+        <article class="card case">
+          <h3>Smartphone bloqué</h3>
+          <dl>
+            <dt>Problème</dt><dd>Téléphone figé ou bloqué par un problème logiciel.</dd>
+            <dt>Intervention</dt><dd>Vérification de propriété, réinitialisation et reconfiguration.</dd>
+            <dt>Résultat</dt><dd>Un téléphone de nouveau utilisable, avec ses applications essentielles.</dd>
+          </dl>
+        </article>
+        <article class="card case">
+          <h3>Ancien PC remis à neuf avec Linux</h3>
+          <dl>
+            <dt>Problème</dt><dd>Un vieil ordinateur trop lent sous Windows.</dd>
+            <dt>Intervention</dt><dd>Installation d'un Linux léger, pilotes et logiciels de bureautique.</dd>
+            <dt>Résultat</dt><dd>Un PC fluide pour l'école, le travail ou la navigation.</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="t-contact">
+    <div class="wrap">
+      <h2 class="title" id="t-contact">Infos pratiques et contact</h2>
+      <p class="intro">Le plus rapide : un message WhatsApp avec le modèle de l'appareil et la panne.</p>
+
+      <div class="contact">
+        <div class="card">
+          <ul class="info">
+            <li>
+              <strong>Téléphone / WhatsApp</strong>
+              <div class="phone-line">
+                <a class="num" href="tel:+243989427516">+243 989 427 516</a>
+                <button type="button" class="btn btn-ghost copy-btn" id="copy-num" data-num="+243 989 427 516">Copier le numéro</button>
+              </div>
+              <p class="status" id="copy-status" role="status" aria-live="polite"></p>
+            </li>
+            <li>
+              <strong>E-mail</strong>
+              <a href="mailto:matabishiraule@gmail.com">matabishiraule@gmail.com</a>
+            </li>
+            <li>
+              <strong>Localisation</strong>
+              Bukavu, Karhale / Bukavu brasserie
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <!-- HORAIRES : modifiez ces lignes selon votre disponibilite reelle (samedi et dimanche surtout). -->
+          <ul class="info">
+            <li>
+              <strong>Horaires</strong>
+              <ul class="hours">
+                <li><span>Lundi au vendredi</span><span>8h00 - 18h00</span></li>
+                <li><span>Samedi</span><span>Selon disponibilité, confirmez sur WhatsApp</span></li>
+                <li><span>Dimanche</span><span>Selon disponibilité, confirmez sur WhatsApp</span></li>
+              </ul>
+            </li>
+            <li>
+              <strong>Réseaux</strong>
+              <div class="social">
+                <!-- A MODIFIER : collez l'adresse exacte de votre page Facebook -->
+                <a class="btn btn-ghost" href="https://www.facebook.com/VOTRE-PAGE" target="_blank" rel="noopener">Facebook</a>
+                <!-- A MODIFIER : remplacez VOTRE_PSEUDO par votre nom d'utilisateur Instagram (profil « Raul Mata ») -->
+                <a class="btn btn-ghost" href="https://www.instagram.com/VOTRE_PSEUDO/" target="_blank" rel="noopener">Instagram : Raul Mata</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <p style="margin-top:1.25rem">
+        <a class="btn btn-wa" href="https://wa.me/243989427516?text=Bonjour%20Raul%2C%20j%27ai%20besoin%20d%27aide%20avec%20mon%20appareil.%0A%0AMod%C3%A8le%20%3A%20%0APanne%20%3A%20%0A%0AMerci%20!" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- TRANSPARENCE -->
+  <section class="alt" aria-labelledby="t-trust">
+    <div class="wrap">
+      <h2 class="title" id="t-trust">Transparence et confidentialité</h2>
+      <ul class="trust">
+        <li><strong>Vos fichiers restent privés.</strong> Photos, messages, documents et mots de passe ne sont ni consultés inutilement, ni copiés, ni partagés.</li>
+        <li><strong>Sauvegarde d'abord.</strong> Avant une réinstallation ou une réinitialisation, je vous préviens des risques pour vos données et je sauvegarde quand c'est possible.</li>
+        <li><strong>Devis avant intervention.</strong> Vous validez le prix et le travail avant que je commence.</li>
+        <li><strong>Appareils dont vous êtes propriétaire.</strong> Je ne débloque pas un appareil dont l'origine est douteuse.</li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span id="year"></span> Raul (Matabishi Raul Cigogo) - Assistance informatique et mobile, Bukavu.
+  </div>
+</footer>
+
+<!-- Barre fixe visible uniquement sur mobile -->
+<div class="sticky">
+  <a class="btn btn-wa" href="https://wa.me/243989427516?text=Bonjour%20Raul%2C%20j%27ai%20besoin%20d%27aide%20avec%20mon%20appareil.%0A%0AMod%C3%A8le%20%3A%20%0APanne%20%3A%20%0A%0AMerci%20!" target="_blank" rel="noopener">Écrire sur WhatsApp</a>
+</div>
+
+<script>
+(function () {
+  var y = document.getElementById("year");
+  if (y) y.textContent = "\u00A9 " + new Date().getFullYear();
+
+  var btn = document.getElementById("copy-num");
+  var status = document.getElementById("copy-status");
+  if (!btn) return;
+
+  function done(ok) {
+    status.textContent = ok ? "Numéro copié." : "Copie impossible : appuyez longuement sur le numéro pour le copier.";
+    setTimeout(function () { status.textContent = ""; }, 3000);
+  }
+
+  btn.addEventListener("click", function () {
+    var num = btn.getAttribute("data-num");
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(num).then(function () { done(true); }, function () { done(false); });
+    } else {
+      var t = document.createElement("textarea");
+      t.value = num;
+      t.setAttribute("readonly", "");
+      t.style.position = "absolute";
+      t.style.left = "-9999px";
+      document.body.appendChild(t);
+      t.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) {}
+      document.body.removeChild(t);
+      done(ok);
+    }
+  });
+})();
+</script>
+</body>
+</html>
